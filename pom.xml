@@ -33,7 +33,7 @@ limitations under the License.
         <liquibase.xsd-version>5.0</liquibase.xsd-version> <!-- Used to include current XSD as classpath resource for liquibase changelist parsing -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.bundle.plugin.version>6.2.0</maven.bundle.plugin.version>
-        <karaf.version>4.4.11</karaf.version>
+        <karaf.version>4.5.1</karaf.version>
         <commons-beanutils.version>1.11.0</commons-beanutils.version>
         <jakarta.activation.version-required-by-jaxbapi-loaded-runtime-by-liquibase-karaf-feature>1.2.2</jakarta.activation.version-required-by-jaxbapi-loaded-runtime-by-liquibase-karaf-feature>
         <!-- versions of dependencies used in integration and unit tests -->
