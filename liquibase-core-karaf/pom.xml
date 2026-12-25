@@ -42,6 +42,11 @@ limitations under the License.
             <version>${commons-beanutils.version}</version>
         </dependency>
         <dependency>
+            <groupId>com.sun.activation</groupId>
+            <artifactId>jakarta.activation</artifactId>
+            <version>${jakarta.activation.version-required-by-jaxbapi-loaded-runtime-by-liquibase-karaf-feature}</version>
+        </dependency>
+        <dependency>
             <groupId>org.liquibase</groupId>
             <artifactId>liquibase-core</artifactId>
             <version>${liquibase.version}</version>
