@@ -18,6 +18,7 @@ Liquibase does pretty much the same thing as [[https://flywaydb.org][flyway]] bu
 
 | Date                   |  Version | Liquibase version | Liquibase slf4j version | Comment                                                      |
 |------------------------+----------+-------------------+-------------------------+--------------------------------------------------------------|
+| <2026-12-27 Sun 19:33> |    5.0.5 |             5.0.5 |                         | Release targeted at karaf 4.5.1 and later                    |
 | <2026-08-28 Fri 22:23> |    5.0.4 |             5.0.4 |                         |                                                              |
 | <2026-05-17 Sun 21:35> |    5.0.3 |             5.0.3 |                         |                                                              |
 | <2026-05-03 Sun 19:19> |    5.0.2 |             5.0.2 |                         |                                                              |
@@ -57,7 +58,7 @@ Liquibase does pretty much the same thing as [[https://flywaydb.org][flyway]] bu
 To install this feature:
  1. start karaf and give the following commands to the karaf console:
     #+BEGIN_EXAMPLE
-      feature:repo-add mvn:no.priv.bang.karaf/liquibase-core-karaf/5.0.4/xml/features
+      feature:repo-add mvn:no.priv.bang.karaf/liquibase-core-karaf/5.0.5/xml/features
       feature:install liquibase-core
     #+END_EXAMPLE
 
@@ -68,7 +69,7 @@ To use liquibase from your own, manually edited, karaf feature, include the feat
 #+BEGIN_SRC xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <features xmlns="http://karaf.apache.org/xmlns/features/v1.4.0" name="ukelonn.bundle.db.liquibase">
-    <repository>mvn:no.priv.bang.karaf/liquibase-core-karaf/5.0.4/xml/features</repository>
+    <repository>mvn:no.priv.bang.karaf/liquibase-core-karaf/5.0.5/xml/features</repository>
     <feature name="ukelonn-db-liquibase">
         <feature>liquibase-core</feature>
     </feature>
@@ -82,7 +83,7 @@ If you generate your karaf feature repository using the karaf-maven-plugin, you 
   <dependency>
       <groupId>no.priv.bang.karaf</groupId>
       <artifactId>liquibase-core-karaf</artifactId>
-      <version>5.0.4</version>
+      <version>5.0.5</version>
       <type>xml</type>
       <classifier>features</classifier>
   </dependency>
